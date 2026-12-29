@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Limonaia</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Centro estetico di esempio: viso, mani e piedi, epilazione e massaggi. Guarda il listino, scegli il giorno e manda la richiesta su WhatsApp.">
+<meta name="theme-color" content="#1b3fae">
+<meta property="og:type" content="website"><meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Limonaia, centro estetico"><meta property="og:description" content="Viso, mani, epilazione e massaggi. Sito di esempio.">
+<meta property="og:image" content="https://savoranigabriele9.github.io/limonaia/anteprima.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://savoranigabriele9.github.io/limonaia/"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icona.svg" type="image/svg+xml">
+<link rel="preload" href="font/serif.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="stile.css?v=1">
+</head>
+<body>
+<p class="avviso">Sito di esempio: centro, indirizzo e prezzi sono inventati.</p>
+<header>
+  <a class="logo" href="#inizio">Limonaia</a>
+  <nav id="menu" aria-label="Menu"><a href="#trattamenti">Trattamenti</a><a href="#prima">La prima volta</a><a href="#orari">Orari e indirizzo</a></nav>
+  <a class="btn giallo" href="#prenota">Prenota</a>
+  <button id="apri" type="button" aria-expanded="false" aria-controls="menu"><i></i><span>Menu</span></button>
+</header>
+<main>
+<section id="inizio">
+  <picture><source media="(max-aspect-ratio:1/1)" srcset="img/nicchia-t.webp"><img id="muro" src="img/nicchia.webp" alt="Una nicchia di maioliche blu e gialle con olio, crema, asciugamani e limoni, illuminata dal sole" fetchpriority="high"></picture>
+  <canvas id="luce" aria-hidden="true"></canvas>
+  <div class="detto"><h1>Un'ora al sole, tutta per te</h1><p>Viso, mani, epilazione e massaggi.</p><div class="fila"><a class="btn giallo" href="#prenota">Prenota</a><a class="btn" href="#trattamenti">Vedi il listino</a></div></div>
+</section>
+<section id="trattamenti" aria-labelledby="tT">
+  <div class="testa"><h2 id="tT">Cosa facciamo</h2><p>Tocca quello che ti serve, poi scegli il giorno.</p><div id="schede"></div></div>
+  <div id="mensola"></div>
+</section>
+<div class="fascia" aria-hidden="true"></div>
+<section id="prima" aria-labelledby="tP">
+  <h2 id="tP">La prima volta da noi</h2>
+  <div class="tre">
+    <div><h3>Ci racconti</h3><p>Allergie, gravidanza, medicine che prendi: bastano cinque minuti e scegliamo insieme il trattamento adatto.</p></div>
+    <div><h3>Ti rilassi</h3><p>Una cabina e una persona alla volta. Strumenti sterilizzati e aperti davanti a te.</p></div>
+    <div><h3>Torni quando vuoi</h3><p>Nessun abbonamento da firmare. Se devi spostare l'appuntamento, basta un messaggio il giorno prima.</p></div>
+  </div>
+</section>
+<section id="prenota" aria-labelledby="tQ">
+  <picture aria-hidden="true"><source media="(max-aspect-ratio:1/1)" srcset="img/tavola-t.webp"><img src="img/tavola.webp" alt="" loading="lazy"></picture>
+  <form id="modulo">
+    <h2 id="tQ">Quando vieni?</h2>
+    <div id="scelti" aria-live="polite"></div>
+    <fieldset><legend>Giorno</legend><div class="scelta" id="giorni"></div></fieldset>
+    <fieldset><legend>Momento</legend><div class="scelta" id="momenti"></div></fieldset>
+    <label for="nome">Nome</label><input id="nome" autocomplete="given-name" maxlength="40">
+    <div class="fila"><a class="btn giallo" id="wa" target="_blank" rel="noopener">Manda su WhatsApp</a><a class="btn" id="mail">Manda una mail</a></div>
+    <p class="nota">Ti rispondiamo noi con l'orario preciso.</p>
+  </form>
+</section>
+<section id="orari" aria-labelledby="tO">
+  <div><h2 id="tO">Orari</h2><dl><div><dt>Martedì – venerdì</dt><dd>9:00 – 19:00</dd></div><div><dt>Sabato</dt><dd>9:00 – 16:00</dd></div><div><dt>Domenica e lunedì</dt><dd>Chiuso</dd></div></dl></div>
+  <div><h2>Dove siamo</h2><p class="via">Vicolo degli Agrumi 3, piano terra</p><p>Parcheggio in piazza, a due minuti a piedi. Suona al portone blu.</p><a class="btn blu" target="_blank" rel="noopener" href="https://wa.me/?text=Ciao%20Limonaia!%20Vorrei%20un'informazione.">Scrivici su WhatsApp</a></div>
+</section>
+</main>
+<div class="fascia" aria-hidden="true"></div>
+<footer><b>Limonaia</b><p>Questo sito non usa cookie.<br>© 2026 Limonaia. Sito creato da StudioSitiWeb</p></footer>
+<div id="barra" hidden><p id="conto"></p><a class="btn giallo" href="#prenota">Scegli il giorno</a></div>
+<script src="sito.js?v=1"></script>
+</body>
+</html>
